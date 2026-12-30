@@ -1,0 +1,13 @@
+services:
+  cache:
+    image: redis:7-alpine
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      READER: ${READER:?set READER}
+      WRITER: ${WRITER:?set WRITER}
+      REDIS_URL: redis://cache:6379/0
+    depends_on:
+      - cache

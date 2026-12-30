@@ -1,0 +1,8 @@
+test,rows,system_version,variant,warmup_ms,trial1_ms,trial2_ms,trial3_ms,median_ms,plan_or_scan,buffers_or_shuffle,result_check,limitations
+Q1 latest orders
+Q2 SKU history
+Q3 day filter
+Q4 paired filter
+Q5 large lines
+Spark sort merge
+Spark broadcast
